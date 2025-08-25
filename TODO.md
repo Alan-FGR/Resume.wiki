@@ -1,2 +1,0 @@
-- [ ] Rename and reorder categories
-- [ ] In skills, use bold for recent experience (add note on top)
